@@ -1,0 +1,28 @@
+revision: 96cefe7ceded0023af71bfb7e3c3e4818b819e84
+total: 2120
+root_landmarks:
+  - README.md
+  - requirements.txt
+file_groups:
+  - extension: .py
+    count: 1801
+    kind: Python
+  - extension: .yaml
+    count: 21
+    kind: YAML
+  - extension: .md
+    count: 16
+    kind: Markdown
+  - extension: .sh
+    count: 9
+    kind: shell
+  - extension: .png
+    count: 2
+    kind: PNG
+  - extension: .svg
+    count: 2
+    kind: SVG
+  - extension: .yml
+    count: 2
+    kind: YAML
+reproduce: git ls-tree -r --name-only <revision>

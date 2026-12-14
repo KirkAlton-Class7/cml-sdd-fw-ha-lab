@@ -1,0 +1,7 @@
+execution_id: INIT-29f3dd914685
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:50:15+00:00"
+commit: 96cefe7ceded0023af71bfb7e3c3e4818b819e84
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/cml-sdd-fw-ha-lab
+observations: KirkAlton-Class7/cml-sdd-fw-ha-lab contains 2120 tracked paths in the analyzed source tree. The largest recognized file groups are Python (1801 .py files), YAML (21 .yaml files), Markdown (16 .md files), shell (9 .sh files), PNG (2 .png files), SVG (2 .svg files), YAML (2 .yml files).
