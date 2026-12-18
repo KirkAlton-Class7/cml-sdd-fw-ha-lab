@@ -11,3 +11,6 @@ lab/state/
 lab/topology.exported.yaml
 # OS noise
 .DS_Store
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
